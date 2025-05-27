@@ -1,0 +1,1 @@
+Elemental is a mod that adds (or more accurately, will add) several features relating to the 4-element superfecta: Fire, Air, Water, and Earth.
