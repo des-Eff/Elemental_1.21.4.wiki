@@ -1,0 +1,1 @@
+crafted into 4 [water charge](https://github.com/des-Eff/Elemental_1.21.4/wiki/Water-Charge)s
