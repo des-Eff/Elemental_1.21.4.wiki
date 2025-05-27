@@ -11,5 +11,5 @@
 <details>
 <summary>Items</summary>
 <br>
-<a href="https://github.com">Water Charge</a>
+<a href="https://github.com/des-Eff/Elemental_1.21.4/wiki/Water-Charge">Water Charge</a>
 </details>
