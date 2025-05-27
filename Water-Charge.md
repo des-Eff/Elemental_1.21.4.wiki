@@ -1,0 +1,1 @@
+crafted from brine rod, propels user a la riptide & resets fall damage
